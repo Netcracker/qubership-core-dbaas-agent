@@ -16,7 +16,7 @@ import (
 	"github.com/netcracker/qubership-core-dbaas-agent/dbaas-agent-service/v2/service"
 	"github.com/netcracker/qubership-core-dbaas-agent/dbaas-agent-service/v2/testutils"
 	"github.com/netcracker/qubership-core-lib-go-actuator-common/v2/apiversion"
-	fiberserver "github.com/netcracker/qubership-core-lib-go-fiber-server-utils/v2"
+	fiberserver "github.com/netcracker/qubership-core-lib-go-fiber-server-utils/v3"
 	"github.com/netcracker/qubership-core-lib-go/v3/configloader"
 	constants "github.com/netcracker/qubership-core-lib-go/v3/const"
 	"github.com/stretchr/testify/assert"
