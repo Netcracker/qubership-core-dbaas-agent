@@ -8,10 +8,10 @@ require (
 	github.com/golang-jwt/jwt v3.2.2+incompatible
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/uuid v1.6.0
-	github.com/netcracker/qubership-core-lib-go-actuator-common/v2 v2.13.2
+	github.com/netcracker/qubership-core-lib-go-actuator-common/v2 v2.13.3
 	github.com/netcracker/qubership-core-lib-go-fiber-server-utils/v2 v2.12.0
-	github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.1
-	github.com/netcracker/qubership-core-lib-go/v3 v3.16.2
+	github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.2
+	github.com/netcracker/qubership-core-lib-go/v3 v3.16.3
 	github.com/stretchr/testify v1.12.1
 	github.com/swaggo/swag v1.16.6
 	github.com/urfave/cli/v2 v2.27.7
